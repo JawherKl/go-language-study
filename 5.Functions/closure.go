@@ -15,6 +15,4 @@ func main() {
     counter := createCounter()
 
     fmt.Println("Counter:", counter())
-    fmt.Println("Counter:", counter())
-    fmt.Println("Counter:", counter())
 }
